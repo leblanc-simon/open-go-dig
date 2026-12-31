@@ -38,7 +38,6 @@ build-linux: ## Build release for GNU/Linux
 	@mkdir -p $(build_path)
 	@CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -ldflags="$(ldflags)" -o $(build_path)$(app_name)-$(version)-linux-amd64 .
 	@CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -ldflags="$(ldflags)" -o $(build_path)$(app_name)-$(version)-linux-arm64 .
-	@CGO_ENABLED=0 GOOS=linux GOARCH=386   go build -ldflags="$(ldflags)" -o $(build_path)$(app_name)-$(version)-linux-386 .
 
 build-darwin: ## Build release for macOS
 	@mkdir -p $(build_path)
@@ -48,4 +47,3 @@ build-darwin: ## Build release for macOS
 build-windows: ## Build release for Windows
 	@mkdir -p $(build_path)
 	@CGO_ENABLED=0 GOOS=windows GOARCH=amd64 go build -ldflags="$(ldflags)" -o $(build_path)$(app_name)-$(version)-windows-amd64.exe .
-	@CGO_ENABLED=0 GOOS=windows GOARCH=386   go build -ldflags="$(ldflags)" -o $(build_path)$(app_name)-$(version)-windows-386.exe .
