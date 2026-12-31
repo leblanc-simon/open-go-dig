@@ -3,9 +3,9 @@ module open-go-dig
 go 1.27.3
 
 require (
-	github.com/miekg/dns v1.1.73
-	golang.org/x/net v0.62.0
-	leblanc.io/open-go-base v1.4.2
+	github.com/miekg/dns v1.1.75
+	golang.org/x/net v0.65.0
+	leblanc.io/open-go-base v1.4.5
 )
 
 require (
@@ -13,13 +13,12 @@ require (
 	github.com/go-chi/httprate v0.16.1 // indirect
 	github.com/ilyakaznacheev/cleanenv v1.5.0 // indirect
 	github.com/joho/godotenv v1.5.1 // indirect
-	github.com/klauspost/cpuid/v2 v2.4.2 // indirect
 	github.com/nicksnyder/go-i18n/v2 v2.7.0 // indirect
 	github.com/realclientip/realclientip-go v1.0.0 // indirect
 	github.com/rs/cors v1.11.1 // indirect
-	github.com/zeebo/xxh3 v1.1.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
-	golang.org/x/text v0.43.0 // indirect
+	github.com/zeebo/xxh3 v1.2.1 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	olympos.io/encoding/edn v0.0.0-20201019073823-d3554ca0b0a3 // indirect
 )
